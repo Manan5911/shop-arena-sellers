@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "333372857881",
+    "project_id": "shop-arena-project",
+    "storage_bucket": "shop-arena-project.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333372857881:android:641b8d04fecdbd4f2ad488",
+        "android_client_info": {
+          "package_name": "com.example.shop_arena_sellers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiZ7IdOaNnXG0Q2hkVJ-eXu29yRJM0TIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
